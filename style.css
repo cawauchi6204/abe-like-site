@@ -1,0 +1,93 @@
+/* できるだけ軽く、昔ながらの見やすさ寄り */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #000;
+  font-family: "MS PGothic", "MS Gothic", "Hiragino Kaku Gothic ProN", "Hiragino Sans", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.wrap {
+  width: 760px;
+  max-width: calc(100% - 24px);
+  margin: 10px auto;
+}
+
+h1 {
+  font-size: 22px;
+  margin: 0 0 6px 0;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 10px 0 6px 0;
+  font-weight: 700;
+}
+
+.sub {
+  font-size: 12px;
+  color: #333;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #999;
+  margin: 10px 0;
+}
+
+a:link, a:visited {
+  color: #0000ee; /* “あの感じ”の青 */
+  text-decoration: underline;
+}
+a:hover, a:active {
+  color: #551a8b;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.menu td {
+  padding: 4px 8px;
+  border: 1px solid #999;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.info th, .info td,
+.list th, .list td {
+  border: 1px solid #999;
+  padding: 6px 8px;
+  vertical-align: top;
+}
+
+.info th {
+  width: 160px;
+  background: #f3f3f3;
+  text-align: left;
+}
+
+.list th {
+  background: #f3f3f3;
+  text-align: left;
+}
+
+.note {
+  margin: 8px 0 0 0;
+  font-size: 13px;
+  color: #222;
+}
+
+.links {
+  margin: 6px 0 0 18px;
+  padding: 0;
+}
+
+.footer {
+  font-size: 12px;
+  color: #333;
+}
